@@ -280,7 +280,7 @@
   "tips_week": null,
   "shift_income_week": null
  },
- "updatedFromExcel": "2026-12-10T23:30",
+ "updatedFromExcel": "2026-12-11T23:27",
  "today": {
   "date": "2026-11-07",
   "priority": "Serve day: eat, no study",
@@ -334,7 +334,7 @@
   },
   "_help": "PLACEHOLDER split. Keys are weekdays: 1 Mon, 2 Tue, 3 Wed, 4 Thu. Replace EDIT ME with exercises like 'Bench 4x6'. Delete placeholder:true when done."
  },
- "data_updated": "2026-12-10T23:30:04-06:00",
+ "data_updated": "2026-12-11T23:27:35-06:00",
  "fresh_start": {
   "date": "2026-11-04",
   "days": 30,
@@ -392,17 +392,38 @@
    "done": false
   },
   {
-   "id": "tips",
-   "text": "Log tips from tonight's shift",
-   "time": "23:00",
+   "id": "sales",
+   "text": "Sales practice: 10 pitch reps",
+   "time": "17:30",
+   "goal": "learning",
+   "priority": "high",
+   "recurring": true,
+   "done": false,
+   "hours": 0.5,
+   "checklist": "sales"
+  },
+  {
+   "id": "phone",
+   "text": "Phone-free hour",
+   "time": "19:45",
+   "goal": "habit",
+   "priority": "medium",
+   "recurring": true,
+   "done": false,
+   "checklist": "phone"
+  },
+  {
+   "id": "money",
+   "text": "Log today's income and spending in the ledger",
+   "time": "21:15",
    "goal": "money",
    "priority": "high",
    "recurring": true,
    "done": false
   },
   {
-   "id": "carry_money",
-   "text": "Carried: Log today's income and spending in the ledger",
+   "id": "carry_tips",
+   "text": "Carried: Log tips from tonight's shift",
    "goal": "money",
    "priority": "high",
    "done": false,
@@ -417,11 +438,11 @@
    "carried": true
   }
  ],
- "tasks_date": "2026-12-11",
- "plan_note": "PLAN: 2.5h learning planned. Lighter day: 8 of 8 missed yesterday. ai skipped (clashes with serve \u2014 eat, no study). sales skipped (clashes with serve \u2014 eat, no study). phone skipped (clashes with serve \u2014 eat, no study). money skipped (clashes with serve \u2014 eat, no study). Make-up gym added (0 of 4 this week). Only 2.5h of learning fits around the calendar. 2 unfinished tasks carried over",
+ "tasks_date": "2026-12-12",
+ "plan_note": "PLAN: 3h learning planned. Lighter day: 8 of 8 missed yesterday. Make-up gym added (0 of 4 this week). 2 unfinished tasks carried over",
  "week_check": {
   "week_start": "2026-12-07",
-  "days_logged": 4,
+  "days_logged": 5,
   "learning_hours": 0,
   "learning_target": 35,
   "gym": 0,
@@ -430,7 +451,7 @@
   "anki_target": 7
  },
  "habit_history": {
-  "start": "2026-11-12",
+  "start": "2026-11-13",
   "days": 30,
   "gym": [
    0,
