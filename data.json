@@ -280,7 +280,7 @@
   "tips_week": null,
   "shift_income_week": null
  },
- "updatedFromExcel": "2026-12-24T23:28",
+ "updatedFromExcel": "2026-12-25T23:27",
  "today": {
   "date": "2026-11-07",
   "priority": "Serve day: eat, no study",
@@ -334,7 +334,7 @@
   },
   "_help": "PLACEHOLDER split. Keys are weekdays: 1 Mon, 2 Tue, 3 Wed, 4 Thu. Replace EDIT ME with exercises like 'Bench 4x6'. Delete placeholder:true when done."
  },
- "data_updated": "2026-12-24T23:28:46-06:00",
+ "data_updated": "2026-12-25T23:27:51-06:00",
  "fresh_start": {
   "date": "2026-11-04",
   "days": 30,
@@ -373,10 +373,10 @@
   },
   {
    "id": "course3",
-   "text": "Course block: Foundations of Humane Technology (60m)",
+   "text": "Course block: Foundations of Humane Technology (30m)",
    "time": "08:00",
    "goal": "learning",
-   "hours": 1.0,
+   "hours": 0.5,
    "priority": "medium",
    "recurring": true,
    "done": false
@@ -384,7 +384,7 @@
   {
    "id": "gym",
    "text": "Gym: make-up session",
-   "time": "09:00",
+   "time": "08:30",
    "goal": "gym",
    "priority": "high",
    "recurring": true,
@@ -417,11 +417,11 @@
    "carried": true
   }
  ],
- "tasks_date": "2026-12-25",
- "plan_note": "PLAN: 2.5h learning planned. Lighter day: 9 of 9 missed yesterday. ai skipped (clashes with serve \u2014 eat, no study). sales skipped (clashes with serve \u2014 eat, no study). phone skipped (clashes with serve \u2014 eat, no study). money skipped (clashes with serve \u2014 eat, no study). Make-up gym added (0 of 4 this week). Only 2.5h of learning fits around the calendar. 2 unfinished tasks carried over",
+ "tasks_date": "2026-12-26",
+ "plan_note": "PLAN: 2h learning planned. Lighter day: 8 of 8 missed yesterday. sales skipped (clashes with serve \u2014 eat, no study). phone skipped (clashes with serve \u2014 eat, no study). money skipped (clashes with serve \u2014 eat, no study). Make-up gym added (0 of 4 this week). Only 2h of learning fits around the calendar. 2 unfinished tasks carried over",
  "week_check": {
   "week_start": "2026-12-21",
-  "days_logged": 4,
+  "days_logged": 5,
   "learning_hours": 0,
   "learning_target": 35,
   "gym": 0,
@@ -430,7 +430,7 @@
   "anki_target": 7
  },
  "habit_history": {
-  "start": "2026-11-26",
+  "start": "2026-11-27",
   "days": 30,
   "gym": [
    0,
