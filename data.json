@@ -280,7 +280,7 @@
   "tips_week": null,
   "shift_income_week": null
  },
- "updatedFromExcel": "2026-12-25T23:27",
+ "updatedFromExcel": "2026-12-26T23:25",
  "today": {
   "date": "2026-11-07",
   "priority": "Serve day: eat, no study",
@@ -334,7 +334,7 @@
   },
   "_help": "PLACEHOLDER split. Keys are weekdays: 1 Mon, 2 Tue, 3 Wed, 4 Thu. Replace EDIT ME with exercises like 'Bench 4x6'. Delete placeholder:true when done."
  },
- "data_updated": "2026-12-25T23:27:51-06:00",
+ "data_updated": "2026-12-26T23:25:50-06:00",
  "fresh_start": {
   "date": "2026-11-04",
   "days": 30,
@@ -382,13 +382,13 @@
    "done": false
   },
   {
-   "id": "gym",
-   "text": "Gym: make-up session",
-   "time": "08:30",
-   "goal": "gym",
-   "priority": "high",
+   "id": "course4",
+   "text": "Course block: HubSpot Inbound Sales (60m)",
+   "time": "15:00",
+   "goal": "learning",
+   "hours": 1.0,
+   "priority": "medium",
    "recurring": true,
-   "checklist": "gym",
    "done": false
   },
   {
@@ -417,11 +417,11 @@
    "carried": true
   }
  ],
- "tasks_date": "2026-12-26",
- "plan_note": "PLAN: 2h learning planned. Lighter day: 8 of 8 missed yesterday. sales skipped (clashes with serve \u2014 eat, no study). phone skipped (clashes with serve \u2014 eat, no study). money skipped (clashes with serve \u2014 eat, no study). Make-up gym added (0 of 4 this week). Only 2h of learning fits around the calendar. 2 unfinished tasks carried over",
+ "tasks_date": "2026-12-27",
+ "plan_note": "PLAN: 3h learning planned. Lighter day: 8 of 8 missed yesterday. sales skipped (clashes with serve \u2014 sunday night). phone skipped (clashes with serve \u2014 sunday night). money skipped (clashes with serve \u2014 sunday night). debt skipped (clashes with serve \u2014 sunday night). 2 unfinished tasks carried over",
  "week_check": {
   "week_start": "2026-12-21",
-  "days_logged": 5,
+  "days_logged": 6,
   "learning_hours": 0,
   "learning_target": 35,
   "gym": 0,
@@ -430,7 +430,7 @@
   "anki_target": 7
  },
  "habit_history": {
-  "start": "2026-11-27",
+  "start": "2026-11-28",
   "days": 30,
   "gym": [
    0,
