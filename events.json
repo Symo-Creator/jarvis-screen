@@ -1,19 +1,7 @@
 {
- "generated": "2026-12-29T23:32:06-06:00",
+ "generated": "2026-12-30T23:30:04-06:00",
  "source": "public beta (generic blocks)",
  "events": [
-  {
-   "title": "Lift",
-   "start": "2026-12-29T05:00:00-06:00",
-   "end": "2026-12-29T06:15:00-06:00",
-   "allDay": false
-  },
-  {
-   "title": "Study block",
-   "start": "2026-12-29T08:30:00-06:00",
-   "end": "2026-12-29T09:45:00-06:00",
-   "allDay": false
-  },
   {
    "title": "Lift",
    "start": "2026-12-30T05:00:00-06:00",
@@ -24,6 +12,18 @@
    "title": "Study block",
    "start": "2026-12-30T08:30:00-06:00",
    "end": "2026-12-30T09:45:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Lift",
+   "start": "2026-12-31T05:00:00-06:00",
+   "end": "2026-12-31T06:15:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Study block",
+   "start": "2026-12-31T08:30:00-06:00",
+   "end": "2026-12-31T09:45:00-06:00",
    "allDay": false
   }
  ]
